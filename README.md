@@ -136,6 +136,14 @@ The project was initially developed and tested using Wokwi.
 
 ## 11. Project Status
 
+**Simulation: Completed**
+
+The ESP32-based environmental monitoring system has been successfully simulated using Wokwi. Sensor readings are transmitted to the ThingSpeak cloud platform over Wi-Fi and visualized through a dashboard.
+
+**Physical Implementation: In Progress**
+
+The physical prototype using an ESP32, DHT22 sensor, and LDR sensor is planned. Hardware testing and real-world validation will be documented in a future update.
+
 | Development Stage | Status |
 |---|---|
 | Circuit design and simulation | Completed |
