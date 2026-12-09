@@ -119,7 +119,13 @@ Nine successful entries were verified in the ThingSpeak channel during testing.
 
 ![ThingSpeak Dashboard](images/thingspeak_dashboard.png)
 
-## 9. Future Improvements
+## 9. Interactive Simulation
+
+The project was initially developed and tested using Wokwi.
+
+**Open the simulation:** [ESP32 Environmental Monitoring System](https://wokwi.com/projects/482726697492050945)
+
+## 10. Future Improvements
 
 - Implement and test the physical hardware prototype.
 - Perform real-world environmental measurements.
@@ -128,7 +134,7 @@ Nine successful entries were verified in the ThingSpeak channel during testing.
 - Introduce additional environmental sensors.
 - Explore automated alerts based on predefined environmental thresholds.
 
-## 10. Project Status
+## 11. Project Status
 
 | Development Stage | Status |
 |---|---|
