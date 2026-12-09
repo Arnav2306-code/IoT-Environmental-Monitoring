@@ -1,0 +1,18 @@
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private credentials
+.env
+secrets.h
