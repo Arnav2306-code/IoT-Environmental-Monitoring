@@ -16,3 +16,6 @@ Thumbs.db
 # Private credentials
 .env
 secrets.h
+
+.pio/
+include/secrets.h

@@ -1,17 +1,19 @@
+#include <Arduino.h>
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include "DHTesp.h"
+#include "secrets.h"
 
 // Sensor pins
 #define DHT_PIN 22
 #define LDR_PIN 34
 
 // Wi-Fi credentials for Wokwi
-const char* ssid = "Wokwi-GUEST";
-const char* password = "";
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 // ThingSpeak API key
-const char* apiKey = "YOUR_THINGSPEAK_WRITE_API_KEY";
+const char* apiKey = THINGSPEAK_WRITE_API_KEY;
 
 // DHT sensor object
 DHTesp dhtSensor;
@@ -30,7 +32,7 @@ void setup() {
   // Connect to Wi-Fi
   Serial.println("Connecting to WiFi...");
 
-  WiFi.begin(ssid, password, 6);
+  WiFi.begin(ssid, password);
 
   while (WiFi.status() != WL_CONNECTED) {
     delay(500);
