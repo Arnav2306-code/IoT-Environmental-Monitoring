@@ -156,4 +156,46 @@ The physical prototype using an ESP32, DHT22 sensor, and LDR sensor is planned. 
 
 ---
 
+## Physical Hardware Implementation
+
+After successfully completing the Wokwi simulation, the project was
+implemented and tested using actual ESP32 hardware.
+
+### Physical Prototype
+
+![Physical Prototype](images/physical_prototype.jpeg)
+
+### Circuit Connections
+
+![Circuit Connections](images/circuit_connections.jpeg)
+
+### ThingSpeak Dashboard
+
+The system successfully transmits environmental readings to ThingSpeak
+for cloud-based monitoring and visualization.
+
+![ThingSpeak Dashboard](images/thingspeak_dashboard.png)
+
+### Serial Monitor Output
+
+The ESP32 displays sensor readings and HTTP communication status
+through the PlatformIO Serial Monitor.
+
+![Serial Monitor](images/serial_monitor.png)
+
+### Complete Working Setup
+
+![Complete Setup](images/complete_setup.jpeg)
+
+## Hardware Implementation Results
+
+- Successfully measured temperature using DHT22.
+- Successfully measured humidity using DHT22.
+- Successfully measured light intensity using LDR.
+- Established Wi-Fi connectivity using ESP32.
+- Successfully transmitted sensor readings to ThingSpeak.
+- Verified cloud-based visualization of sensor data.
+
+---
+
 **Developed as an Electrical Engineering and IoT learning project.**
